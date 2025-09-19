@@ -1,0 +1,63 @@
+/* Body centré avec fond rose */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f7f2f6; /* rose doux */
+  font-family: sans-serif;
+}
+
+/* Le card */
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+  overflow: hidden;
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  display: block;
+}
+
+/* Contenu */
+.content {
+  padding: 1.2rem;
+}
+
+.tag {
+  display: inline-block;
+  background: #f3e8ff;
+  color: #6b21a8;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.3rem 0.8rem;
+  border-radius: 9999px;
+  margin-bottom: 0.8rem;
+}
+
+h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.2rem;
+  color: #111827;
+}
+
+p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #e5e7eb;
+  padding: 0.8rem 1.2rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
